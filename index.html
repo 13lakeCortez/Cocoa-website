@@ -33,10 +33,11 @@
         <div class="window-body">
             <figure>
                 <img src="pictures/picture1.PNG" alt="Gaming Machine">
-                <p>This is a Batocera retro gaming "console" that I built. It is running off a Raspberry Pi 4 as its
+                <figcaption>This is a Batocera retro gaming "console" that I built. It is running off a Raspberry Pi 4
+                    as its
                     main processor with active cooling. It has 64 GB of storage and 2 GB of RAM. The casing is entirely
                     3D printed, and I designed it all myself. It is running the Linux distro Batocera. It can play
-                    everything up to the N64 and PS1.</p>
+                    everything up to the N64 and PS1.</figcaption>
             </figure>
         </div>
     </div>
@@ -46,9 +47,11 @@
         <div class="window-body">
             <figure>
                 <img src="pictures/picture2.PNG" alt="Under-water ROV">
-                <p>This remotely operated vehicle (ROV) is quite basic. It has no code, minimal circuits, and is
+                <figcaption>This remotely operated vehicle (ROV) is quite basic. It has no code, minimal circuits, and
+                    is
                     basically just PVC pipe and duct tape. The battery directly runs power to the controller and into
-                    the motors. I strapped a 270-degree fishing camera on it, and it worked surprisingly well.</p>
+                    the motors. I strapped a 270-degree fishing camera on it, and it worked surprisingly well.
+                </figcaption>
             </figure>
         </div>
     </div>
@@ -58,9 +61,10 @@
         <div class="window-body">
             <figure>
                 <img src="pictures/picture3.png" alt="Robot Arm WOP">
-                <p>This is what I am working on right now. It's an ESP32 robotic arm that responds to wake words and
+                <figcaption>This is what I am working on right now. It's an ESP32 robotic arm that responds to wake
+                    words and
                     makes movements. I haven't had time to work on it recently :[ . But I'll
-                    probably-maybe-maybenot-probablynot finish it.</p>
+                    probably-maybe-maybenot-probablynot finish it.</figcaption>
             </figure>
         </div>
     </div>
@@ -78,7 +82,7 @@
     <script>
         const music = document.getElementById('music');
         function startMusic() {
-            music.play();
+            music.play().catch(() => { });
             document.removeEventListener('click', startMusic);
             document.removeEventListener('keydown', startMusic);
             document.removeEventListener('touchstart', startMusic);
@@ -221,7 +225,7 @@
             "All truths are easy to understand once they are discovered; the point is to discover them. - Galileo Galilei",
             "Learning never exhausts the mind. - Leonardo da Vinci",
             "Know thy self, know thy enemy. A thousand battles, a thousand victories. - Sun Tzu",
-            "People cherish you for who you were, not what you did. -Krupram Patel"
+            "People cherish you for who you were, not what you did. - Krupram Patel"
         ];
 
         function showRandomQuote() {

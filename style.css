@@ -60,32 +60,26 @@ body {
     }
 }
 
-.rainbow {
-    background-image: linear-gradient(90deg, red, orange, yellow, lime, green, cyan, blue, violet, red);
+.rainbow,
+.shimmer {
+    display: block;
+    width: 100%;
+    text-align: center;
     background-size: 300px 100%;
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
     font-weight: bold;
     animation: rainbow-move 3s linear infinite;
-    text-align: center;
-    text-shadow:
-        0 0 6px rgba(255, 255, 255, 0.6),
-        0 0 15px rgba(255, 255, 255, 0.3);
+    filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.5));
+}
+
+.rainbow {
+    background-image: linear-gradient(90deg, red, orange, yellow, lime, green, cyan, blue, violet, red);
 }
 
 .shimmer {
     background-image: linear-gradient(90deg, #6b6b6b, #c0c0c0, #ffffff, #c0c0c0, #6b6b6b);
-    background-size: 300px 100%;
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-    font-weight: bold;
-    animation: rainbow-move 3s linear infinite;
-    text-align: center;
-    text-shadow:
-        0 0 6px rgba(255, 255, 255, 0.6),
-        0 0 15px rgba(255, 255, 255, 0.3);
 }
 
 @keyframes rainbow-move {
