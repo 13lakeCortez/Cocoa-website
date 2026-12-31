@@ -100,6 +100,7 @@
             const TIP_Y = -20;
 
             document.addEventListener('mousemove', (e) => {
+                cursor.style.display = 'block';
                 cursor.style.left = e.clientX + 'px';
                 cursor.style.top = e.clientY + 'px';
 
@@ -113,6 +114,10 @@
                 dot.style.top = (e.clientY + TIP_Y) + 'px';
                 document.body.appendChild(dot);
                 setTimeout(() => dot.remove(), 1000);
+            });
+
+            document.documentElement.addEventListener('mouseleave', () => {
+                cursor.style.display = 'none';
             });
         }
 
