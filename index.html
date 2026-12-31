@@ -23,6 +23,24 @@
             color: #ffffff;
         }
 
+        * {
+            cursor: none;
+        }
+
+        #cursor {
+            position: fixed;
+            width: 40px;
+            height: 40px;
+            pointer-events: none;
+            z-index: 9999;
+            transform: translate(-50%, -50%);
+        }
+
+        #cursor img {
+            width: 100%;
+            height: 100%;
+        }
+
         .rainbow {
             background-image: linear-gradient(90deg, red, orange, yellow, lime, green, cyan, blue, violet, red);
             background-size: 300px 100%;
@@ -48,12 +66,6 @@
         }
 
         figure img {
-            width: 100%;
-            height: auto;
-            display: block;
-        }
-
-        figure img {
             width: 400px;
             max-width: 100%;
             height: auto;
@@ -68,7 +80,7 @@
 
 <body>
 
-    <div id="cursor"><img src="pictures/cursor.PNG" alt=""></div>
+    <div id="cursor"><img src="pictures/cursor.png" alt=""></div>
 
     <audio id="music" loop src="music/song.mp3"></audio>
     <p class="rainbow">Click anywhere to start the music</p>
@@ -78,17 +90,17 @@
     <p>A sample of what I waste my time on-</p>
 
     <figure>
-        <img src="pictures/picture1.PNG" alt="Description of pic 1">
+        <img src="pictures/picture1.png" alt="Description of pic 1">
         <figcaption>Description of pic 1</figcaption>
     </figure>
 
     <figure>
-        <img src="pictures/picture2.PNG" alt="Description of pic 2">
+        <img src="pictures/picture2.png" alt="Description of pic 2">
         <figcaption>Description of pic 2</figcaption>
     </figure>
 
     <figure>
-        <img src="pictures/picture3.PNG" alt="Description of pic 3">
+        <img src="pictures/picture3.png" alt="Description of pic 3">
         <figcaption>Description of pic 3</figcaption>
     </figure>
 
