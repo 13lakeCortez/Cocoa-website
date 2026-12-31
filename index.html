@@ -1,3 +1,4 @@
+\
 <!DOCTYPE html>
 <html lang="en">
 
@@ -20,37 +21,59 @@
     <p class="rainbow">Click anywhere to start the music</p>
 
     <h1 class="shimmer">Blake's Website</h1>
-    <h2>My Wonderful Inventions</h2>
-    <p>A sample of what I waste my time on.</p>
 
-    <figure>
-        <img src="pictures/picture1.PNG" alt="Gaming Machine">
-        <figcaption>BATOCERA ARCADE GAMING CABINET</figcaption>
-        <p>This is a Batocera retro gaming "console" that I built. It is running off a Raspberry Pi 4 as its main
-            processor with active cooling. It has 64 GB of storage and 2 GB of RAM. The casing is entirely 3D printed,
-            and I designed it all myself. It is running the Linux distro Batocera. It can play everything up to the N64
-            and PS1.</p>
-    </figure>
+    <div class="window">
+        <div class="titlebar">My Wonderful Inventions</div>
+        <div class="window-body">
+            <p>A sample of what I waste my time on.</p>
+        </div>
+    </div>
 
-    <figure>
-        <img src="pictures/picture2.PNG" alt="Under-water ROV">
-        <figcaption>UNDER-WATER ROBOT WITH CAMERA</figcaption>
-        <p>This remotely operated vehicle (ROV) is quite basic. It has no code, minimal circuits, and is basically just
-            PVC pipe and duct tape. The battery directly runs power to the controller and into the motors. I strapped a
-            270-degree fishing camera on it, and it worked surprisingly well.</p>
-    </figure>
+    <div class="window">
+        <div class="titlebar">BATOCERA ARCADE GAMING CABINET</div>
+        <div class="window-body">
+            <figure>
+                <img src="pictures/picture1.PNG" alt="Gaming Machine">
+                <p>This is a Batocera retro gaming "console" that I built. It is running off a Raspberry Pi 4 as its
+                    main processor with active cooling. It has 64 GB of storage and 2 GB of RAM. The casing is entirely
+                    3D printed, and I designed it all myself. It is running the Linux distro Batocera. It can play
+                    everything up to the N64 and PS1.</p>
+            </figure>
+        </div>
+    </div>
 
-    <figure>
-        <img src="pictures/picture3.png" alt="Robot Arm WOP">
-        <figcaption>ROBOT ARM WORK IN PROGRESS</figcaption>
-        <p>This is what I am working on right now. It's an ESP32 robotic arm that responds to wake words and makes
-            movements. I haven't had time to work on it recently :[. But I'll probably-maybe-maybenot-probablynot finish
-            it.</p>
-    </figure>
+    <div class="window">
+        <div class="titlebar">UNDER-WATER ROBOT WITH CAMERA</div>
+        <div class="window-body">
+            <figure>
+                <img src="pictures/picture2.PNG" alt="Under-water ROV">
+                <p>This remotely operated vehicle (ROV) is quite basic. It has no code, minimal circuits, and is
+                    basically just PVC pipe and duct tape. The battery directly runs power to the controller and into
+                    the motors. I strapped a 270-degree fishing camera on it, and it worked surprisingly well.</p>
+            </figure>
+        </div>
+    </div>
 
-    <h2>Important quote</h2>
-    <div class="quote-box">
-        <p id="quote"></p>
+    <div class="window">
+        <div class="titlebar">ROBOT ARM WORK IN PROGRESS</div>
+        <div class="window-body">
+            <figure>
+                <img src="pictures/picture3.png" alt="Robot Arm WOP">
+                <p>This is what I am working on right now. It's an ESP32 robotic arm that responds to wake words and
+                    makes movements. I haven't had time to work on it recently :[ . But I'll
+                    probably-maybe-maybenot-probablynot finish it.</p>
+            </figure>
+        </div>
+    </div>
+
+    <div class="window">
+        <div class="titlebar quote-title">
+            <span>Important Quote</span>
+            <img id="reroll" src="pictures/die.png" alt="Re-roll quote">
+        </div>
+        <div class="window-body">
+            <p id="quote"></p>
+        </div>
     </div>
 
     <script>
@@ -125,8 +148,13 @@
             "I think, therefore I am. - René Descartes"
         ];
 
-        const randomIndex = Math.floor(Math.random() * quotes.length);
-        document.getElementById('quote').textContent = quotes[randomIndex];
+        function showRandomQuote() {
+            const randomIndex = Math.floor(Math.random() * quotes.length);
+            document.getElementById('quote').textContent = quotes[randomIndex];
+        }
+
+        showRandomQuote();
+        document.getElementById('reroll').addEventListener('click', showRandomQuote);
     </script>
 </body>
 

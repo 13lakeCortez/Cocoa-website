@@ -98,12 +98,6 @@ figcaption {
     margin-top: 8px;
 }
 
-.quote-box {
-    border: 2px solid #ffffff;
-    padding: 15px;
-    margin: 30px 0;
-}
-
 .particle {
     position: fixed;
     width: 12px;
@@ -124,4 +118,53 @@ figcaption {
     to {
         transform: translateY(80px) scale(0);
     }
+}
+
+.window {
+    border: 3px solid #0948a6;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #000000;
+    margin: 20px 0;
+    overflow: hidden;
+}
+
+.titlebar {
+    background: linear-gradient(#5a9bff, #a8c8ff);
+    border-bottom: 3px solid #0a5fb5;
+    color: #ffffff;
+    text-shadow: 1px 1px 0 #0a4aa9;
+    font-weight: bold;
+    padding: 6px 10px;
+}
+
+.window-body {
+    padding: 15px;
+}
+
+.window-body p {
+    margin: 0;
+}
+
+.window-body figure {
+    margin: 0;
+}
+
+.window-body figure img {
+    margin-bottom: 12px;
+}
+
+.window-body figure img {
+    border: 3px solid #0a5fb5
+}
+
+.quote-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#reroll {
+    height: 24px;
+    width: auto;
 }
