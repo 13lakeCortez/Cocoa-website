@@ -68,6 +68,10 @@ body {
     color: transparent;
     font-weight: bold;
     animation: rainbow-move 3s linear infinite;
+    text-align: center;
+    text-shadow:
+        0 0 6px rgba(255, 255, 255, 0.6),
+        0 0 15px rgba(255, 255, 255, 0.3);
 }
 
 .shimmer {
@@ -78,6 +82,10 @@ body {
     color: transparent;
     font-weight: bold;
     animation: rainbow-move 3s linear infinite;
+    text-align: center;
+    text-shadow:
+        0 0 6px rgba(255, 255, 255, 0.6),
+        0 0 15px rgba(255, 255, 255, 0.3);
 }
 
 @keyframes rainbow-move {
@@ -143,6 +151,7 @@ figcaption {
     text-shadow: 1px 1px 0 #0a4aa9;
     font-weight: bold;
     padding: 6px 10px;
+    font-size: 20px;
 }
 
 .window-body {
