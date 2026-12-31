@@ -171,6 +171,7 @@ figcaption {
 #reroll {
     height: 24px;
     width: auto;
+    image-rendering: pixelated;
 }
 
 ::-webkit-scrollbar {
