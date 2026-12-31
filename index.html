@@ -1,4 +1,3 @@
-\
 <!DOCTYPE html>
 <html lang="en">
 
@@ -89,27 +88,29 @@
         document.addEventListener('touchstart', startMusic);
 
         const cursor = document.getElementById('cursor');
-        document.addEventListener('mousemove', (e) => {
-            cursor.style.left = e.clientX + 'px';
-            cursor.style.top = e.clientY + 'px';
-        });
+        const showCustomCursor = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
-        let lastDrop = 0;
-        const TIP_X = -6;
-        const TIP_Y = -20;
+        if (showCustomCursor && cursor) {
+            let lastDrop = 0;
+            const TIP_X = -6;
+            const TIP_Y = -20;
 
-        document.addEventListener('mousemove', (e) => {
-            const now = Date.now();
-            if (now - lastDrop < 150) return;
-            lastDrop = now;
+            document.addEventListener('mousemove', (e) => {
+                cursor.style.left = e.clientX + 'px';
+                cursor.style.top = e.clientY + 'px';
 
-            const dot = document.createElement('span');
-            dot.className = 'particle';
-            dot.style.left = (e.clientX + TIP_X) + 'px';
-            dot.style.top = (e.clientY + TIP_Y) + 'px';
-            document.body.appendChild(dot);
-            setTimeout(() => dot.remove(), 1000);
-        });
+                const now = Date.now();
+                if (now - lastDrop < 150) return;
+                lastDrop = now;
+
+                const dot = document.createElement('span');
+                dot.className = 'particle';
+                dot.style.left = (e.clientX + TIP_X) + 'px';
+                dot.style.top = (e.clientY + TIP_Y) + 'px';
+                document.body.appendChild(dot);
+                setTimeout(() => dot.remove(), 1000);
+            });
+        }
 
         const smallStars = document.querySelector('.stars-small');
         const bigStars = document.querySelector('.stars-big');
