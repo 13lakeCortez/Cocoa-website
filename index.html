@@ -1,32 +1,74 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <meta name="author" content="Blake">
-    <meta name="description" content="Smith">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Blake's Website</title>
+    <style>
+        body {
+            margin: 0 auto;
+            padding: 20px;
+            max-width: 800px;
+            background: #83fefe
+        }
 
-    <link rel-"stylesheet" href>
+        figure {
+            margin: 30px 0;
+        }
 
-    <title>
-        Blakes Website
-    </title>
+        figure img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        figcaption {
+            margin-top: 8px;
+        }
+    </style>
 </head>
 
 <body>
-    <h1> Life of Blake </h1>
-    <h2> Key events in the Blake Histry </h2>
-    <p> - I was born <br>- now</p>
-    <h2> 2 Truths 1 lie </h2>
-    <p>
-        I was world #1 ranked subway surfers player once <br> You cant spell glove without love <br> my monitor is 600$
 
-    <div>
-        <p style="color: green; text-decoration: underline;">
-            cool
-        </p>
-        <p> class="box" </p>
-    </div>
+    <audio id="music" loop src="music/Song.mp3"></audio>
+    <p>Click anywhare to start the music</p>
 
+    <h1>Blake's Website</h1>
+
+    <h2>Heading</h2>
+    <p>Blah Blah Blah for now</p>
+
+    <figure>
+        <img src="..." alt="Description of pic 1">
+        <figcaption>Description of pic 1</figcaption>
+    </figure>
+
+    <figure>
+        <img scr="..." alt="Description of pic 2">
+        <figcaption>Description of pic 2</figcaption>
+    </figure>
+
+    <figure>
+        <img scr="..." alt="Description of pic 3">
+        <figcaption>Description of pic 3</figcaption>
+    </figure>
+
+    <h2>Heading</h2>
+    <p>Blah Blah Blah for now </p>
+
+    <script>
+        const music = document.getElementById('music');
+        function startMusic() {
+            music.play();
+            document.removeEventListener('click', startMusic);
+            document.removeEventListener('keydown', startMusic);
+            document.removeEventListener('touchstart', startMusic);
+        }
+        document.addEventListener('click', startMusic);
+        document.addEventListener('keydown', startMusic);
+        document.addEventListener('touchstart', startMusic);
+    </script>
 </body>
 
 </html>
