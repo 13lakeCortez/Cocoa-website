@@ -10,6 +10,9 @@
 
 <body>
 
+    <div class="stars stars-small"></div>
+    <div class="stars stars-big"></div>
+
     <div id="cursor"><img src="pictures/cursor.png" alt=""></div>
 
     <audio id="music" loop src="music/song.mp3"></audio>
@@ -72,6 +75,15 @@
             dot.style.top = (e.clientY + TIP_Y) + 'px';
             document.body.appendChild(dot);
             setTimeout(() => dot.remove(), 1000);
+        });
+
+        const smallStars = document.querySelector('.stars-small');
+        const bigStars = document.querySelector('.stars-big');
+
+        window.addEventListener('scroll', () => {
+            const y = window.scrollY;
+            smallStars.style.backgroundPositionY = (-y * 0.2) + 'px';
+            bigStars.style.backgroundPositionY = (-y * 0.6) + 'px';
         });
 
         const quotes = [
