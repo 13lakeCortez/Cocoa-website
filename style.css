@@ -60,7 +60,19 @@ body {
     }
 }
 
-.rainbow,
+.rainbow {
+    display: block;
+    width: 100%;
+    text-align: center;
+    background-size: 300px 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-weight: bold;
+    animation: rainbow-move 3s linear infinite;
+    filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.5));
+}
+
 .shimmer {
     display: block;
     width: 100%;
@@ -72,6 +84,7 @@ body {
     font-weight: bold;
     animation: rainbow-move 3s linear infinite;
     filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.5));
+    font-size: 50px;
 }
 
 .rainbow {
