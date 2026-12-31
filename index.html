@@ -53,6 +53,13 @@
             display: block;
         }
 
+        figure img {
+            width: 400px;
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
         figcaption {
             margin-top: 8px;
         }
@@ -65,21 +72,21 @@
     <p class="rainbow">Click anywhere to start the music</p>
 
     <h1>Blake's Website</h1>
-    <h2>Heading</h2>
-    <p>Blah Blah Blah for now</p>
+    <h2>My Wonderful Inventions</h2>
+    <p>A sample of what I waste my time on-</p>
 
     <figure>
-        <img src="..." alt="Description of pic 1">
+        <img src="pictures/picture1.PNG" alt="Description of pic 1">
         <figcaption>Description of pic 1</figcaption>
     </figure>
 
     <figure>
-        <img scr="..." alt="Description of pic 2">
+        <img src="pictures/picture2.PNG" alt="Description of pic 2">
         <figcaption>Description of pic 2</figcaption>
     </figure>
 
     <figure>
-        <img scr="..." alt="Description of pic 3">
+        <img src="pictures/picture3.png" alt="Description of pic 3">
         <figcaption>Description of pic 3</figcaption>
     </figure>
 
@@ -97,7 +104,15 @@
         document.addEventListener('click', startMusic);
         document.addEventListener('keydown', startMusic);
         document.addEventListener('touchstart', startMusic);
+
+        const cursor = document.getElementById('cursor');
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+        });
     </script>
 </body>
+
+<div id="cursor"><img src="pictures/cursor.gif" alt=""></div>
 
 </html>
